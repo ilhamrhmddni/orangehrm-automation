@@ -1,24 +1,26 @@
 {
-  "name": "orangehrm-login-automation",
-  "version": "1.0.0",
-  "description": "Test automation for OrangeHRM Login Feature",
+  "name": "quiz-3",
+  "version": "1.0.0", 
+  "description": "Test automation for OrangeHRM Login Feature - FIXED VERSION",
   "main": "index.js",
   "scripts": {
     "cy:open": "cypress open",
     "cy:run": "cypress run",
     "cy:run:chrome": "cypress run --browser chrome",
-    "cy:run:firefox": "cypress run --browser firefox",
+    "cy:run:firefox": "cypress run --browser firefox", 
     "cy:run:headless": "cypress run --headless",
-    "test": "cypress run",
-    "test:headed": "cypress run --headed",
-    "test:spec": "cypress run --spec"
+    "cy:run:spec": "cypress run --spec cypress/e2e/login.cy.js",
+    "test": "cypress run --spec cypress/e2e/login.cy.js",
+    "test:headed": "cypress run --headed --spec cypress/e2e/login.cy.js",
+    "test:debug": "cypress run --headed --no-exit --spec cypress/e2e/login.cy.js"
   },
   "keywords": [
     "cypress",
-    "automation",
+    "automation", 
     "testing",
     "orangehrm",
-    "login"
+    "login",
+    "e2e"
   ],
   "author": "Your Name",
   "license": "MIT",

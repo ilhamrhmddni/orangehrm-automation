@@ -1,6 +1,4 @@
-// ***********************************************************
-// This file is processed and loaded automatically before 
-// your test files.
-// ***********************************************************
-
 import './commands'
+
+// biar error JS dari demo site gak bikin test gagal
+Cypress.on('uncaught:exception', () => false)
